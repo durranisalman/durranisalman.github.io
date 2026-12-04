@@ -5,12 +5,20 @@
     <link>/authors/n.-yang/</link>
       <atom:link href="/authors/n.-yang/index.xml" rel="self" type="application/rss+xml" />
     <description>N. Yang</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 21 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
       <title>N. Yang</title>
       <link>/authors/n.-yang/</link>
     </image>
+    
+    <item>
+      <title>OTFS‐Based Lightweight Physical‐Layer Authentication for Grant‐Free LEO Satellite‐Assisted IoT Networks</title>
+      <link>/publication/journal89/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/journal89/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Impact of Pointing Errors and Correlated Wall Blockages on Practical Grid-based Indoor Terahertz Communication Systems</title>
@@ -41,14 +49,6 @@
       <link>/publication/conf100/</link>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <guid>/publication/conf100/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>OTFS‐Based Lightweight Physical‐Layer Authentication for Grant‐Free LEO Satellite‐Assisted IoT Networks</title>
-      <link>/publication/journal89/</link>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>/publication/journal89/</guid>
       <description></description>
     </item>
     

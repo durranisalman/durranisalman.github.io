@@ -117,18 +117,34 @@
     </item>
     
     <item>
-      <title>Impact of Pointing Errors and Correlated Wall Blockages on Practical Grid-based Indoor Terahertz Communication Systems</title>
-      <link>/publication/journal85/</link>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>/publication/journal85/</guid>
+      <title>OTFS‐Based Lightweight Physical‐Layer Authentication for Grant‐Free LEO Satellite‐Assisted IoT Networks</title>
+      <link>/publication/journal89/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/journal89/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Our group photo is here.</title>
+      <link>/post/news24/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/post/news24/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Radio Frequency Fingerprint Identification via Federated Meta-Learning</title>
       <link>/publication/journal86/</link>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
       <guid>/publication/journal86/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Impact of Pointing Errors and Correlated Wall Blockages on Practical Grid-based Indoor Terahertz Communication Systems</title>
+      <link>/publication/journal85/</link>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/journal85/</guid>
       <description></description>
     </item>
     
@@ -153,14 +169,6 @@
       <link>/publication/conf100/</link>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <guid>/publication/conf100/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>OTFS‐Based Lightweight Physical‐Layer Authentication for Grant‐Free LEO Satellite‐Assisted IoT Networks</title>
-      <link>/publication/journal89/</link>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>/publication/journal89/</guid>
       <description></description>
     </item>
     
@@ -503,14 +511,14 @@
 &lt;p&gt;&lt;strong&gt;Conference Session Chair:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;2014 IEEE International Conference on Communications (ICC), Sydney, Australia (Session CT-P1: Communication Theory Interactive Presentations).&lt;/li&gt;
-&lt;li&gt;2007 IEEE PIMRC conference, Athens, Greece (Session 36: Smart Antennas I &amp;amp; Session 62: Selforganization of wireless networks).&lt;/li&gt;
+&lt;li&gt;2007 IEEE PIMRC conference, Athens, Greece (Session 36: Smart Antennas I &amp;amp; Session 62: Self organization of wireless networks).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Conference Technical Program Committee Member:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;IEEE International Conference on Communications (&lt;strong&gt;ICC&lt;/strong&gt;): 2025-2012.&lt;/li&gt;
-&lt;li&gt;IEEE Global Telecommunications Conference (&lt;strong&gt;Globecom&lt;/strong&gt;): 2025-2016.&lt;/li&gt;
+&lt;li&gt;IEEE International Conference on Communications (&lt;strong&gt;ICC&lt;/strong&gt;): 2027-2012.&lt;/li&gt;
+&lt;li&gt;IEEE Global Telecommunications Conference (&lt;strong&gt;Globecom&lt;/strong&gt;): 2027-2016.&lt;/li&gt;
 &lt;li&gt;IEEE Vehicular Technology Conference (&lt;strong&gt;VTC&lt;/strong&gt;): 2018-2017.&lt;/li&gt;
 &lt;li&gt;IEEE International Conference on Signal Processing and Communication Systems (&lt;strong&gt;ICSPCS&lt;/strong&gt;): 2016-2013.&lt;/li&gt;
 &lt;li&gt;IEEE &lt;strong&gt;Globecom Workshop&lt;/strong&gt; - Emerging Technologies for 5G Wireless Cellular Networks: 2016-2014.&lt;/li&gt;
@@ -566,12 +574,14 @@
 &lt;li&gt;2015: University of New Brunswick, Canada&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Examiner for &lt;strong&gt;32&lt;/strong&gt; external PhD thesis&lt;/strong&gt;
+&lt;li&gt;&lt;strong&gt;Examiner for &lt;strong&gt;34&lt;/strong&gt; external PhD thesis&lt;/strong&gt;
 &lt;ul&gt;
+&lt;li&gt;2026: University of Technology Sydney&lt;/li&gt;
+&lt;li&gt;2026: RMIT University&lt;/li&gt;
 &lt;li&gt;2025: Univ. of Melbourne&lt;/li&gt;
-&lt;li&gt;2025: University of Sydney.&lt;/li&gt;
-&lt;li&gt;2024: Monash University.&lt;/li&gt;
-&lt;li&gt;2024: University of Sydney.&lt;/li&gt;
+&lt;li&gt;2025: University of Sydney&lt;/li&gt;
+&lt;li&gt;2024: Monash University&lt;/li&gt;
+&lt;li&gt;2024: University of Sydney&lt;/li&gt;
 &lt;li&gt;2023: RMIT University&lt;/li&gt;
 &lt;li&gt;2022: UNSW, Adfa&lt;/li&gt;
 &lt;li&gt;2022: University of Sydney&lt;/li&gt;
@@ -621,15 +631,36 @@
       <pubDate>Sun, 01 Oct 2023 18:35:04 +1100</pubDate>
       <guid>/people/</guid>
       <description>&lt;p&gt;I am passionately committed to the supervision of research students.&lt;/p&gt;
-&lt;p&gt;To date, I have supervised 100 students including 4 Postdoctoral Research Fellows, 15 PhD students (14 graduated), 6 Master of Engineering Hons students, 31 Bachelor of Engineering Research &amp;amp; Development students and 44 Bachelor of Engineering Research Hons students.&lt;/p&gt;
+&lt;p&gt;To date, I have supervised 103 students including 4 Postdoctoral Research Fellows, 18 PhD students (14 graduated), 6 Master of Engineering Hons students, 31 Bachelor of Engineering Research &amp;amp; Development students and 44 Bachelor of Engineering Research Hons students.&lt;/p&gt;
 &lt;p&gt;Please see my CV for full details, including student awards and honours and career outcomes. The details about my current and past PhD students are below.&lt;/p&gt;
 &lt;h3 id=&#34;current-phd-students&#34;&gt;&lt;strong&gt;Current PhD Students&lt;/strong&gt;&lt;/h3&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;https://scholar.google.com/citations?user=ItbhVeQAAAAJ&amp;amp;hl=en&#34;&gt;Muhammad Sufyan Haider&lt;/a&gt;&lt;/strong&gt;, To do, Commencing in 2027
+&lt;ul&gt;
+&lt;li&gt;Scholarship(s): &lt;a href=&#34;https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend&#34;&gt;Australian Government RTP Scholarship&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Co-supervisor: Dr. Nan Yang and Dr. Xiangyun Zhou.&lt;/li&gt;
+&lt;li&gt;Joint PhD publication outcomes: To do&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;https://www.linkedin.com/in/salman-shafie/&#34;&gt;Salman Shafie&lt;/a&gt;&lt;/strong&gt;, AI-Native Wireless Networks, Sep. 2026 - present
+&lt;ul&gt;
+&lt;li&gt;Scholarship(s): &lt;a href=&#34;https://s-durrani.com/project/arc_goal/&#34;&gt;DP26-Funded Scholarship&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Co-supervisor: Dr. Nan Yang.&lt;/li&gt;
+&lt;li&gt;Joint PhD publication outcomes: To do&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;https://scholar.google.com/citations?user=-nby0fkAAAAJ&amp;amp;hl=zh-CN&#34;&gt;Peifeng Zhang&lt;/a&gt;&lt;/strong&gt;, AI-Native Wireless Networks, Sep. 2026 - present
+&lt;ul&gt;
+&lt;li&gt;Scholarship(s): &lt;a href=&#34;https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-university-research-scholarships&#34;&gt;ANU University Research Scholarship&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Co-supervisor: Dr. Nan Yang and Dr. Xiangyun Zhou.&lt;/li&gt;
+&lt;li&gt;Joint PhD publication outcomes: To do&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href=&#34;https://www.linkedin.com/in/iiusman/?originalSubdomain=pk&#34;&gt;Muhammad Usman&lt;/a&gt;&lt;/strong&gt;, IRS and OTFS for 6G Wireless Networks, Aug. 2023 - present
 &lt;ul&gt;
 &lt;li&gt;Scholarship(s): &lt;a href=&#34;https://www.anu.edu.au/study/scholarships/find-a-scholarship/anu-university-research-scholarships&#34;&gt;ANU University Research Scholarship&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;Co-supervisor: Dr. Nan Yang and Dr. Xiangyun Zhou.&lt;/li&gt;
-&lt;li&gt;Joint PhD publication outcomes: To do.&lt;/li&gt;
+&lt;li&gt;Joint PhD publication outcomes: 2 journals (1 under review).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
